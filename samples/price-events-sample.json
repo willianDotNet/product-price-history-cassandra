@@ -1,0 +1,35 @@
+[
+  {
+    "eventId": "11111111-1111-1111-1111-111111111101",
+    "sku": "SKU-0001",
+    "changedAt": "2026-12-01T10:00:00Z",
+    "oldPrice": 399.90,
+    "newPrice": 349.90,
+    "currency": "BRL",
+    "reason": "campaign-summer",
+    "source": "pricing-engine",
+    "ttlSeconds": 7776000
+  },
+  {
+    "eventId": "11111111-1111-1111-1111-111111111102",
+    "sku": "SKU-0001",
+    "changedAt": "2026-12-02T14:30:00Z",
+    "oldPrice": 349.90,
+    "newPrice": 369.90,
+    "currency": "BRL",
+    "reason": "margin-adjustment",
+    "source": "pricing-engine",
+    "ttlSeconds": 7776000
+  },
+  {
+    "eventId": "11111111-1111-1111-1111-111111111103",
+    "sku": "SKU-0002",
+    "changedAt": "2026-12-02T16:15:00Z",
+    "oldPrice": 129.00,
+    "newPrice": 119.00,
+    "currency": "BRL",
+    "reason": "competitor-match",
+    "source": "pricing-engine",
+    "ttlSeconds": 7776000
+  }
+]
